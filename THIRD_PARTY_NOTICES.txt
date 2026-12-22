@@ -1,0 +1,93 @@
+Paperlize — Third-party notices
+
+Paperlize 自有程序为专有软件，保留所有权利。下列第三方作品不受
+Paperlize 专有条款限制，适用各自的许可。Third-party works retain
+their respective licenses and are not subject to the proprietary restrictions.
+
+1. MIT License
+
+zotero-plugin-toolkit 5.1.0-beta.13
+Copyright © 2022 <copyright windingwind>
+
+Vue 3.5.26 (including @vue/runtime-dom, @vue/runtime-core, @vue/reactivity,
+@vue/shared)
+Copyright (c) 2018-present, Yuxi (Evan) You
+
+KaTeX 0.16.45
+Copyright (c) 2013-2020 Khan Academy and other contributors
+
+marked-katex-extension 5.1.8
+Copyright (c) 2021 @markedjs
+
+Marked 17.0.4
+Copyright (c) 2018+, MarkedJS (https://github.com/markedjs/)
+Copyright (c) 2011-2018, Christopher Jeffrey (https://github.com/chjj/)
+
+Feather-derived portions of lucide-vue-next 0.562.0
+Copyright (c) 2013-2023 Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. Lucide (lucide-vue-next 0.562.0) — ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2023 as part
+of Feather (MIT). All other copyright (c) for Lucide are held by Lucide
+Contributors 2025.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+3. Markdown (notice included with Marked)
+
+Copyright © 2004, John Gruber
+http://daringfireball.net/
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+* Neither the name “Markdown” nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+This software is provided by the copyright holders and contributors “as is” and any express or implied warranties, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose are disclaimed. In no event shall the copyright owner or contributors be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) however caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise) arising in any way out of the use of this software, even if advised of the possibility of such damage.
+
+4. Source Serif 4 — SIL Open Font License 1.1
+
+Google Inc. The font files and complete license are distributed together
+in content/fonts/ (see content/fonts/SourceSerif4-OFL.txt).
+
+5. Citation Style Language (CSL) styles — CC BY-SA 3.0 Unported
+
+China National Standard GB/T 7714-2015 (numeric, 中文)
+http://www.zotero.org/styles/china-national-standard-gb-t-7714-2015-numeric
+China National Standard GB/T 7714-2015 (author-date, 中文)
+http://www.zotero.org/styles/china-national-standard-gb-t-7714-2015-author-date
+Author: 牛耕田. Contributor: Zeping Lee. Style metadata dated 2024-01-22.
+Both styles are embedded as XML text. These styles and adaptations of them
+remain licensed under Creative Commons Attribution-ShareAlike 3.0 Unported:
+https://creativecommons.org/licenses/by-sa/3.0/
