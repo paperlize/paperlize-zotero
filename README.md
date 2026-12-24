@@ -1,7 +1,7 @@
-# Paperlize for Zotero 10
+# Paperlize for Zotero 10 & 11
 
 > 在 Zotero 阅读器里向论文提问，点击回答中的 `[Pn]` 页码跳回 PDF 原文核对。  
-> Ask questions inside the Zotero 10 PDF reader and click `[Pn]` page badges to jump straight back to the source page for verification.
+> Ask questions inside the Zotero 10 / 11 PDF reader and click `[Pn]` page badges to jump straight back to the source page for verification.
 
 **官网 / Website**: [https://paperlize.cn](https://paperlize.cn) · **安装指南 / Install**: [https://paperlize.cn/install](https://paperlize.cn/install) · **定价说明 / Pricing**: [https://paperlize.cn/pricing](https://paperlize.cn/pricing) · **最新版本下载 / Latest Release**: [Releases](https://github.com/paperlize/paperlize-zotero/releases/latest)
 
@@ -21,7 +21,7 @@
 
 ## 核心特性 / Key Features
 
-- **零配置开箱即用**：国内备案服务（浙ICP备2026047911号-4），安装 `.xpi` 后在 Zotero 10 阅读器侧栏微信扫码即可提问，无需自备海外 API Key 或配置代理。
+- **零配置开箱即用**：国内备案服务（浙ICP备2026047911号-4），安装 `.xpi` 后在 Zotero 10 / 11 阅读器侧栏微信扫码即可提问，无需自备海外 API Key 或配置代理。
 - **`[Pn]` 页码溯源与点击跳页**：回答中有原文依据的结论会附带已验证的 `[Pn]` 页码标记，点击即可直接跳回 PDF 对应页核对原句、表格与受试者流程图；无页码证据的标记会灰显区分。页码帮助定位，不代替人工查证。
 - **阅读器上下文协同**：支持 PDF 全文分段检索、划词发送提问、右键批注追问与图表截图提问，内置数学公式（KaTeX）渲染。
 - **受控写回 Zotero**：支持将整理好的结论写回 Zotero 条目笔记（Note）、标签（Tag）或收藏夹（Collection），每次写入前均弹出参数可编辑的确认框，也支持一键导出 GB/T 7714、APA、IEEE、BibTeX 等引文格式。
@@ -30,10 +30,10 @@
 
 ## 下载与安装 / Installation
 
-**兼容版本**：Zotero 10 桌面版（`10.0 – 10.*`，支持 macOS / Windows / Linux）
+**兼容版本**：Zotero 10 / 11 桌面版（`10.0 – 11.*`，支持 macOS / Windows / Linux）
 
 1. 前往本仓库 [**Releases 页面**](https://github.com/paperlize/paperlize-zotero/releases/latest) 或官网 [https://paperlize.cn/install](https://paperlize.cn/install) 下载最新的 `paperlize.xpi`（*Safari 浏览器如自动解压，请右键链接选择「下载链接的文件」*）。
-2. 打开 Zotero 10 桌面版，点击顶部菜单 **工具（Tools） → 插件（Plugins）**。
+2. 打开 Zotero 10 或 Zotero 11 桌面版，点击顶部菜单 **工具（Tools） → 插件（Plugins）**。
 3. 点击右上角齿轮图标 ⚙️，选择 **Install Plugin From File…（从文件安装插件）**，选中刚下载的 `.xpi` 文件。
 4. 双击打开任意英文或中文 PDF 文献，在右侧面板切换到 **Paperlize**，微信扫码登录即可开始提问。
 
